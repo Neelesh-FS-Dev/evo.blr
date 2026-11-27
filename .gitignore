@@ -41,3 +41,4 @@ qa/screenshots/
 test-results/
 playwright-report/
 qa/lighthouse/
+.vercel
