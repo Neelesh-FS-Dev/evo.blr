@@ -42,3 +42,6 @@ test-results/
 playwright-report/
 qa/lighthouse/
 .vercel
+
+# Vercel project link (per machine)
+.vercel
