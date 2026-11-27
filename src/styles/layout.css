@@ -1,0 +1,314 @@
+/* Site header, mobile navigation and footer. */
+
+.site-header {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: var(--z-header);
+  height: var(--header-h);
+  border-bottom: 1px solid transparent;
+  transition:
+    background-color var(--dur-base) var(--ease-out),
+    border-color var(--dur-base) var(--ease-out);
+}
+
+.site-header.is-solid {
+  background: var(--emerald);
+  border-bottom-color: var(--border-hairline);
+}
+
+.site-header__inner {
+  display: flex;
+  align-items: center;
+  gap: var(--space-5);
+  height: 100%;
+}
+
+.brand {
+  display: inline-flex;
+  flex: none;
+  min-height: 44px;
+  align-items: center;
+  text-decoration: none;
+}
+
+.brand img {
+  width: auto;
+  height: 46px;
+}
+
+.primary-nav {
+  margin-left: auto;
+}
+
+.primary-nav ul {
+  display: flex;
+  align-items: center;
+  gap: clamp(1rem, 2.2vw, 2.5rem);
+}
+
+.primary-nav__link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 0.9375rem;
+  text-decoration: none;
+  color: var(--ivory);
+}
+
+.primary-nav__link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 9px;
+  height: 1px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform var(--dur-base) var(--ease-out);
+}
+
+.primary-nav__link:hover::after,
+.primary-nav__link[aria-current='page']::after {
+  transform: scaleX(1);
+}
+
+.primary-nav__link[aria-current='page'] {
+  color: var(--champagne);
+}
+
+/* Mobile menu button. */
+.menu-toggle {
+  display: none;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 44px;
+  min-width: 44px;
+  margin-left: auto;
+  padding: 0 var(--space-2);
+  background: transparent;
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+}
+
+.menu-toggle__bars {
+  position: relative;
+  width: 20px;
+  height: 10px;
+}
+
+.menu-toggle__bars::before,
+.menu-toggle__bars::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: var(--ivory);
+  transition: transform var(--dur-fast) var(--ease-out);
+}
+
+.menu-toggle__bars::before {
+  top: 2px;
+}
+
+.menu-toggle__bars::after {
+  bottom: 2px;
+}
+
+.menu-toggle[aria-expanded='true'] .menu-toggle__bars::before {
+  transform: translateY(4px) rotate(45deg);
+}
+
+.menu-toggle[aria-expanded='true'] .menu-toggle__bars::after {
+  transform: translateY(-4px) rotate(-45deg);
+}
+
+.menu-toggle__label {
+  font-size: 0.875rem;
+  letter-spacing: 0.04em;
+}
+
+/* Full-screen mobile navigation. Rendered inside the header so it sits above the WebGL-free page. */
+.mobile-nav {
+  /* Starts below the header bar so the Close button stays visible and tappable. */
+  position: fixed;
+  inset: var(--header-h) 0 0 0;
+  z-index: var(--z-dialog);
+  display: flex;
+  flex-direction: column;
+  padding:
+    calc(env(safe-area-inset-top, 0px) + var(--space-5))
+    var(--gutter)
+    calc(env(safe-area-inset-bottom, 0px) + var(--space-6));
+  background: var(--emerald);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.mobile-nav[hidden] {
+  display: none;
+}
+
+.mobile-nav__list {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.mobile-nav__link {
+  display: flex;
+  align-items: center;
+  min-height: 56px;
+  font-family: var(--font-display);
+  font-size: clamp(2.25rem, 9vw, 3.25rem);
+  line-height: 1;
+  text-decoration: none;
+  color: var(--ivory);
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.mobile-nav__link[aria-current='page'] {
+  color: var(--champagne);
+}
+
+.mobile-nav__footer {
+  display: grid;
+  gap: var(--space-3);
+  margin-top: auto;
+  padding-top: var(--space-7);
+}
+
+/* Footer */
+.site-footer {
+  position: relative;
+  z-index: var(--z-content);
+  padding: var(--space-9) 0 var(--space-6);
+  background: var(--midnight);
+  border-top: 1px solid var(--border-hairline);
+}
+
+.site-footer__grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: var(--space-7) var(--gutter);
+}
+
+.site-footer__wordmark {
+  grid-column: 1 / span 5;
+}
+
+.site-footer__wordmark img {
+  width: min(100%, 340px);
+  height: auto;
+}
+
+.site-footer__tagline {
+  margin-top: var(--space-4);
+  font-family: var(--font-display);
+  font-size: var(--fs-sub);
+  font-style: italic;
+  color: var(--text-muted-on-dark);
+}
+
+.site-footer__visit {
+  grid-column: 7 / span 3;
+  display: grid;
+  gap: var(--space-3);
+  align-content: start;
+}
+
+.site-footer__visit address {
+  display: grid;
+  gap: 2px;
+  color: var(--text-muted-on-dark);
+}
+
+.site-footer__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3) var(--space-5);
+  align-items: center;
+  margin-top: var(--space-2);
+}
+
+.site-footer__nav {
+  grid-column: 10 / span 3;
+  display: grid;
+  gap: var(--space-3);
+  align-content: start;
+}
+
+.site-footer__nav ul {
+  display: grid;
+  gap: var(--space-1);
+}
+
+.site-footer__nav a {
+  display: inline-flex;
+  min-height: 40px;
+  align-items: center;
+  text-decoration: none;
+}
+
+.site-footer__nav a:hover {
+  color: var(--champagne);
+}
+
+.site-footer__legal {
+  display: grid;
+  gap: var(--space-2);
+  margin-top: var(--space-8);
+  padding-top: var(--space-5);
+  border-top: 1px solid var(--border-hairline);
+  font-size: var(--fs-small);
+  color: var(--text-muted-on-dark);
+}
+
+/* Breakpoints. Desktop first in intent: nav is visible from 768px, collapses below. */
+@media (max-width: 1100px) {
+  .primary-nav ul {
+    gap: 1rem;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .primary-nav__link {
+    font-size: 0.875rem;
+  }
+  .header-reserve {
+    padding-inline: 0.85rem;
+    font-size: 0.8125rem;
+  }
+  .site-footer__wordmark {
+    grid-column: 1 / span 6;
+  }
+  .site-footer__visit {
+    grid-column: 1 / span 6;
+  }
+  .site-footer__nav {
+    grid-column: 7 / span 6;
+  }
+}
+
+@media (max-width: 767px) {
+  .primary-nav,
+  .header-reserve {
+    display: none;
+  }
+  .menu-toggle {
+    display: inline-flex;
+  }
+  .site-footer__wordmark,
+  .site-footer__visit,
+  .site-footer__nav {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Logo marks sit on the surface itself, not on the generic image placeholder background. */
+.brand img,
+.site-footer__wordmark img {
+  background: transparent;
+}

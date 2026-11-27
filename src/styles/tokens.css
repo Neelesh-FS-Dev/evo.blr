@@ -1,0 +1,78 @@
+/*
+ * EVO design tokens. Semantic names are used everywhere in components; raw palette values are
+ * only referenced here. Contrast ratios (WCAG 2.2) are recorded in DESIGN_SYSTEM.md.
+ */
+:root {
+  /* Palette */
+  --emerald: #062d29;
+  --teal: #006c63;
+  --midnight: #071b18;
+  --ivory: #f1ebdd;
+  --chilli: #a32629;
+  --champagne: #c6ac79;
+  --ink-1: #101917;
+  --ink-2: #142421;
+
+  /* Semantic colour */
+  --bg-page: var(--midnight);
+  --bg-surface: var(--emerald);
+  --bg-raised: var(--ink-2);
+  --bg-light: var(--ivory);
+  --bg-accent: var(--chilli);
+  --bg-teal: var(--teal);
+  --text-on-dark: var(--ivory);
+  --text-muted-on-dark: rgb(241 235 221 / 0.8);
+  --text-accent-on-dark: var(--champagne);
+  --text-on-light: var(--ink-1);
+  --border-hairline: rgb(198 172 121 / 0.45);
+  --border-on-light: rgb(16 25 23 / 0.22);
+  --focus-ring: var(--champagne);
+  --scrim: rgb(7 27 24 / 0.55);
+
+  /* Typography */
+  --font-display: 'Instrument Serif', 'Iowan Old Style', 'Times New Roman', serif;
+  --font-body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --fs-hero: clamp(3rem, 2rem + 6vw, 9.5rem);
+  --fs-section: clamp(2.25rem, 1.4rem + 3.2vw, 5.5rem);
+  --fs-sub: clamp(1.75rem, 1.3rem + 1.4vw, 2.5rem);
+  --fs-body: clamp(1rem, 0.96rem + 0.2vw, 1.125rem);
+  --fs-small: 0.875rem;
+  --fs-eyebrow: 0.75rem;
+  --lh-tight: 0.95;
+  --lh-body: 1.55;
+  --tracking-eyebrow: 0.16em;
+
+  /* Layout */
+  --gutter: clamp(1.25rem, 0.5rem + 4vw, 6rem);
+  --max-width: 1440px;
+  --header-h: 76px;
+  --radius-none: 0;
+  --radius-sm: 2px;
+
+  /* Spacing scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 6rem;
+  --space-10: 8rem;
+
+  /* Motion. Functional controls use the fast duration; editorial reveals use base or slow. */
+  --dur-fast: 180ms;
+  --dur-base: 450ms;
+  --dur-slow: 800ms;
+  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+
+  /* Z-index scale */
+  --z-base: 0;
+  --z-canvas: 1;
+  --z-content: 2;
+  --z-header: 50;
+  --z-skip: 60;
+  --z-dialog: 100;
+}

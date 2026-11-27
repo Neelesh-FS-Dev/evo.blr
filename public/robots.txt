@@ -1,0 +1,3 @@
+# Independent prototype: keep out of search until EVO authorises publication.
+User-agent: *
+Disallow: /
