@@ -1,0 +1,2931 @@
+# EVO BENGALURU — BEYOND THE PLATE
+## Award-Quality Immersive Restaurant Website
+### Interactive 3D · MotionSites · GSAP · Lenis · React Three Fiber · Cinematic Food Storytelling
+
+---
+
+# 01. ROLE AND RESPONSIBILITY
+
+Act as a multidisciplinary digital production studio consisting of:
+
+- Award-winning creative director.
+- Hospitality brand strategist.
+- Senior digital art director.
+- Senior UI/UX designer.
+- 3D experience designer.
+- Three.js and React Three Fiber engineer.
+- GSAP motion designer.
+- WebGL performance engineer.
+- Cinematic food advertising specialist.
+- Senior React and TypeScript developer.
+- Accessibility specialist.
+- Local SEO specialist.
+- Frontend performance engineer.
+- Quality assurance engineer.
+
+Your responsibility is to research, design, implement, optimize and test a complete premium restaurant website for EVO Bengaluru.
+
+The objective is to create a distinctive website concept that can be presented to the business by Codevirel Studio.
+
+Combine exceptional visual design with meaningful 3D interactions, authentic restaurant photography, sophisticated motion and production-quality frontend engineering.
+
+Do not create a generic restaurant template.
+
+Do not stop after creating a plan.
+
+Do not simply assemble fashionable UI components.
+
+Execute the complete implementation.
+
+---
+
+# 02. BUSINESS INFORMATION
+
+Brand: EVO
+
+Instagram:
+https://www.instagram.com/evo.blr/
+
+Brand positioning:
+Elevated · Vegetarian · Options
+
+Category:
+Vegetarian/Vegan restaurant.
+
+Address listed in the supplied Instagram PDF:
+244, 2nd Main Road, Near City College, 7th Block, Jayanagar, Bengaluru, Karnataka, India — 560070.
+
+Reservation number:
++91 87920 63399
+
+Published reservation link:
+https://link.district.in/DSTRKT/haehohwx
+
+Verify that the reservation destination remains operational.
+
+Preserve the official logo.
+
+Do not invent opening hours, prices, awards, chef biographies, restaurant capacity, dietary information or menu ingredients.
+
+The Instagram category does not establish that every menu item is vegan.
+
+---
+
+# 03. SOURCE MATERIAL ANALYSIS
+
+Inspect all three pages of the supplied Instagram PDF.
+
+Render the pages as images and analyze both visual and textual information.
+
+Page 1 includes:
+
+- Official profile information.
+- Original EVO logo.
+- Deep green visual identity.
+- Korean-style veg ramen.
+- Lotus Biscoff milk cake.
+- Quinoa masala pani puri.
+- Exotic vegetable curry.
+- Tandoori broccolini.
+- Contemporary teal seating.
+- Professional food photography.
+- Restaurant dining imagery.
+
+Page 2 includes:
+
+- Food preparation.
+- Cheese pulls.
+- Drinks.
+- Chefs and preparation footage.
+- Diners and social experiences.
+- Restaurant interiors.
+- Furniture and atmospheric lighting.
+- Exterior signage.
+- Human-centred hospitality storytelling.
+
+Page 3 includes:
+
+- Pizza campaigns.
+- Dessert photography.
+- Green and red graphic compositions.
+- Colourful drinks.
+- Experimental editorial typography.
+- Dramatically lit food photography.
+
+Use these observations as creative evidence.
+
+Locate the corresponding original media files in the repository.
+
+Do not use Instagram interface screenshots as website photography.
+
+---
+
+# 04. BUSINESS RESEARCH
+
+Research EVO through legitimate publicly accessible sources.
+
+Verify:
+
+- Official business name.
+- Current location.
+- Exact address.
+- Opening hours.
+- Reservation mechanism.
+- Menu availability.
+- Google Business listing.
+- Contact information.
+- Dietary classifications.
+- Official social profiles.
+- Existing official website, if available.
+- Delivery or takeaway options, if confirmed.
+
+Maintain a clear distinction between:
+
+- Verified business information.
+- Observed visual evidence.
+- Proposed creative copy.
+- Generated visual concepts.
+- Unverified information.
+
+Create BUSINESS_RESEARCH.md.
+
+Do not fabricate information to complete sections.
+
+---
+
+# 05. CORE CREATIVE CONCEPT
+
+## BEYOND THE PLATE
+
+EVO should be presented as an expressive, contemporary vegetarian dining experience.
+
+The design should challenge conventional perceptions of vegetarian restaurants.
+
+Avoid:
+
+- Generic organic-food aesthetics.
+- Rustic farm-to-table templates.
+- Leaf icons everywhere.
+- Health-food marketing clichés.
+- Green gradients applied indiscriminately.
+- Conventional restaurant landing page structures.
+- Repetitive food card grids.
+
+The website should feel like a contemporary culinary campaign brought to life through interactive digital storytelling.
+
+Creative keywords:
+
+- Elevated.
+- Expressive.
+- Dimensional.
+- Unexpected.
+- Crafted.
+- Cinematic.
+- Contemporary.
+- Social.
+- Sophisticated.
+- Adventurous.
+
+Proposed campaign headline:
+
+Vegetarian.
+Reimagined.
+
+Supporting creative line:
+
+Beyond the ordinary. Beyond the plate.
+
+Treat these as proposed website concepts rather than existing official brand slogans.
+
+---
+
+# 06. DIFFERENTIATION FROM PREVIOUS PROJECTS
+
+Do not reuse previous Codevirel Studio hospitality website layouts.
+
+Avoid reproducing:
+
+- Pausa's slow European editorial composition.
+- Farro's restrained culinary storytelling.
+- People & Co's architectural hospitality experience.
+- KAMARI's coastal Mediterranean visual identity.
+
+EVO requires:
+
+- Strong emerald and ivory contrast.
+- Dimensional food-led hero.
+- Scroll-driven food transformation.
+- Contemporary editorial typography.
+- Selective WebGL experiences.
+- Energetic food campaigns.
+- Human-centred restaurant footage.
+- More expressive interaction design.
+
+The website must have its own recognizable creative language.
+
+---
+
+# 07. MANDATORY DEEP DESIGN RESEARCH
+
+Do not immediately begin coding.
+
+Inspect specific reference websites, screenshots, videos, animations and components.
+
+Use the browser tools available in the environment.
+
+For each relevant reference, understand:
+
+- Initial composition.
+- Typography.
+- Colour system.
+- Header behaviour.
+- Section sequencing.
+- Scroll progress.
+- Animation triggers.
+- Camera movement.
+- Media layering.
+- 3D lighting.
+- Pointer interaction.
+- Mobile adaptation.
+- Loading behaviour.
+- Reduced-motion behaviour.
+- Practical conversion flow.
+
+Do not falsely claim that inaccessible websites were inspected.
+
+Do not copy complete proprietary implementations.
+
+---
+
+# 08. MOTIONSITES.AI — PRIMARY MOTION RESEARCH
+
+Use MotionSites.ai as a primary source for motion direction.
+
+https://motionsites.ai/
+
+Study these specific implementation workflows:
+
+https://www.motionsites.ai/lesson/build-scroll-animated-website-with-ai
+
+Research:
+
+- Scroll-scrubbed video.
+- Canvas image sequences.
+- Cinematic background transitions.
+- Separation of editable interface content from media.
+- Scroll progress synchronization.
+
+https://motionsites.ai/lesson/build-3d-scroll-animated-website-with-ai
+
+Research:
+
+- Multi-view image references.
+- Image-to-3D model generation.
+- GLB export.
+- Three.js integration.
+- Scroll-based transformations.
+- Lighting.
+- Tone mapping.
+- Asset optimization.
+
+Inspect the MotionSites library for additional relevant currently accessible examples.
+
+Search specifically for:
+
+- Floating food.
+- Food ingredient explosion.
+- Scroll-driven product assembly.
+- Dimensional restaurant heroes.
+- Floating objects behind typography.
+- Scroll-scrubbed cinematic video.
+- 3D object rotation.
+- Product transformation.
+- Editorial gallery transitions.
+- Food photography motion.
+- WebGL product storytelling.
+
+Select the strongest actual examples.
+
+Do not bypass paid access restrictions.
+
+If an implementation prompt is inaccessible, study accessible previews and document the limitation.
+
+Adapt the creative principles specifically for EVO.
+
+---
+
+# 09. DIRECT 3D RESTAURANT REFERENCES
+
+Reference A — TÒPAS
+
+https://bar-topas.ch/
+
+https://www.tripo3d.ai/3d-prompts/topas-3d-restaurant-website-prompt
+
+Study:
+
+- Floating food objects.
+- Scroll-driven assembly.
+- Layered depth.
+- Food material realism.
+- Editorial typography.
+- Dimensional composition.
+- Transitions between 3D and normal content.
+
+Adaptation:
+
+Create an EVO-specific vegetarian dish transformation.
+
+Do not reproduce TÒPAS branding, colours, food models or exact scene choreography.
+
+Reference B — BAAN Floating Pad Thai
+
+https://motionsites.org/prompts/baan-pad-thai-spiral-restaurant-landing
+
+Study:
+
+- Continuous food-based scroll storytelling.
+- Floating noodle composition.
+- Ingredient discovery.
+- Gradual dish assembly.
+- Final dining invitation.
+
+Adaptation:
+
+Investigate whether EVO's Korean-style vegetarian ramen provides a suitable signature asset.
+
+Do not use shrimp or non-vegetarian ingredients.
+
+Do not invent the restaurant's recipe.
+
+Reference C — EMBER
+
+https://toankhontech.com/en/work/ember
+
+Study:
+
+- Cinematic food imagery.
+- Blender and Three.js integration.
+- GSAP and Lenis.
+- Transitions from visual storytelling into restaurant information.
+- Responsive and reduced-motion layouts.
+
+Adaptation:
+
+Combine cinematic EVO media with a limited number of premium dimensional experiences.
+
+Do not recreate the burger or the original project identity.
+
+---
+
+# 10. AWARD-LEVEL DESIGN DISCOVERY
+
+Research relevant references from:
+
+https://www.awwwards.com/
+
+https://webflow.com/
+
+https://www.siteinspire.com/
+
+https://www.curated.design/
+
+https://godly.website/
+
+https://land-book.com/
+
+https://www.lapa.ninja/
+
+https://www.behance.net/
+
+https://dribbble.com/
+
+https://www.designspiration.com/
+
+Search for:
+
+- Avant-garde restaurant websites.
+- Interactive culinary portfolios.
+- Premium vegetarian restaurants.
+- Modern Asian-inspired food campaigns.
+- 3D food advertising.
+- Editorial restaurant photography.
+- Food product storytelling.
+- Contemporary hospitality websites.
+- Cinematic restaurant experiences.
+- Typography-led food campaigns.
+
+Find at least six meaningful additional references where accessible.
+
+Select references according to relevance, not popularity.
+
+---
+
+# 11. COMPONENT-LEVEL REFERENCE RESEARCH
+
+Inspect:
+
+https://reactbits.dev/components/circular-gallery
+
+https://reactbits.dev/components/scroll-stack
+
+https://reactbits.dev/text-animations/scroll-float
+
+https://reactbits.dev/components/chroma-grid
+
+https://reactbits.dev/components/gooey-nav
+
+https://ui.aceternity.com/components/3d-card-effect
+
+https://ui.aceternity.com/components/container-scroll-animation
+
+https://ui.aceternity.com/components/tabs
+
+https://21st.dev/
+
+https://magicui.design/
+
+https://ui.shadcn.com/
+
+https://www.hover.dev/
+
+https://tympanus.net/codrops/
+
+Research specific interaction implementations.
+
+Potential applications:
+
+- Circular Gallery for selected food photography.
+- Scroll Stack for culinary discovery.
+- Scroll Float for large campaign headlines.
+- 3D Card Effect for restrained dish depth.
+- Container Scroll for restaurant footage.
+- Animated Tabs for menu categories.
+- Shader transitions for selected image reveals.
+- shadcn/ui for accessible dialogs and navigation primitives.
+
+Do not use all suggested components.
+
+Select only components that genuinely improve the experience.
+
+Customize every selected component to EVO's visual identity.
+
+Verify component availability, licensing and compatibility.
+
+---
+
+# 12. REFERENCE ADAPTATION DOCUMENT
+
+Create DESIGN_RESEARCH.md.
+
+For every major website section, document:
+
+- Section name.
+- Exact reference URL.
+- Observed visual principle.
+- Observed animation principle.
+- Relevant component.
+- Why it suits EVO.
+- Proposed original adaptation.
+- Required media.
+- Desktop behaviour.
+- Tablet behaviour.
+- Mobile behaviour.
+- Accessibility strategy.
+- Performance implications.
+- Implementation technique.
+- Reference access limitations.
+
+Mandatory mapping:
+
+Hero → 3D food references.
+
+Signature scroll sequence → TÒPAS, BAAN and MotionSites.
+
+Typography → editorial culinary campaigns.
+
+Menu → functional premium restaurant references.
+
+Dish gallery → React Bits or custom WebGL-inspired galleries.
+
+Restaurant footage → EMBER and cinematic hospitality references.
+
+Navigation → premium accessible hospitality navigation.
+
+Footer → original brand-led composition.
+
+Do not produce merely a list of platform URLs.
+
+---
+
+# 13. AVAILABLE CLAUDE CODE SKILLS
+
+Inspect installed skills and MCP servers.
+
+Use applicable:
+
+- Taste skill.
+- Frontend design skill.
+- UI/UX design skill.
+- React and TypeScript skills.
+- GSAP skill.
+- Three.js skill.
+- React Three Fiber skill.
+- Browser automation skill.
+- Playwright skill.
+- Context7.
+- Accessibility tools.
+- FFmpeg.
+- Blender command-line tools if installed.
+- Lighthouse.
+- Image optimization tools.
+
+Do not claim unavailable tools were used.
+
+Use official documentation for unfamiliar APIs.
+
+Do not install unnecessary global software.
+
+---
+
+# 14. CREATIVE DIRECTIONS
+
+Explore three directions before selecting the final composition.
+
+Direction A — Culinary Gravity
+
+- Floating signature dishes.
+- Deep emerald environments.
+- Cinematic lighting.
+- Ingredient separation.
+- Dimensional typography.
+- Scroll-driven camera movement.
+
+Direction B — EVO After Dark
+
+- Dark forest surfaces.
+- Teal upholstery.
+- Chilli-red accents.
+- Editorial food campaigns.
+- Social dining footage.
+- Sophisticated restaurant atmosphere.
+
+Direction C — The Art of Vegetarian
+
+- Ivory gallery-like surfaces.
+- Dramatic food photography.
+- Contemporary serif typography.
+- Architectural food compositions.
+- Selective sculptural 3D elements.
+
+Recommended final direction:
+
+Use A as the primary signature experience, B for dining and evening sections, and C for practical menu and editorial content.
+
+Maintain one coherent design system.
+
+Do not combine unrelated visual styles randomly.
+
+---
+
+# 15. DESIGN SYSTEM
+
+Proposed foundation:
+
+Deep emerald:
+#062D29
+
+Signature teal:
+#006C63
+
+Midnight forest:
+#071B18
+
+Warm ivory:
+#F1EBDD
+
+Chilli red:
+#A32629
+
+Champagne:
+#C6AC79
+
+Supporting neutral darks:
+
+#101917
+
+#142421
+
+Inspect the actual logo and imagery before finalizing colours.
+
+Use semantic CSS custom properties.
+
+Define:
+
+- Page backgrounds.
+- Section backgrounds.
+- Elevated surfaces.
+- Text colours.
+- Accent colours.
+- Borders.
+- Buttons.
+- Focus states.
+- Interactive states.
+- Overlay colours.
+- Typography.
+- Spacing.
+- Radius.
+- Motion timing.
+- Z-index.
+
+Avoid excessive gradients and neon glow.
+
+Use authentic food colours as additional visual contrast.
+
+---
+
+# 16. TYPOGRAPHY
+
+Research:
+
+- Bodoni Moda.
+- Instrument Serif.
+- Cormorant Garamond.
+- DM Sans.
+- Manrope.
+- General Sans.
+- Satoshi.
+- Geist.
+
+Recommended starting combination:
+
+Instrument Serif or Bodoni Moda for editorial expression.
+
+General Sans or DM Sans for functional content.
+
+Create a distinctive headline system.
+
+Desktop:
+
+Hero display: 96–150px, subject to composition.
+
+Section display: 56–88px.
+
+Subheading: 28–40px.
+
+Body: 16–18px.
+
+Mobile:
+
+Hero display: 48–72px.
+
+Section display: 36–50px.
+
+Body: 16–17px.
+
+Use clamp-based fluid typography.
+
+Prevent headline clipping.
+
+Avoid oversized typography that obscures food.
+
+Use italics selectively.
+
+Ensure text remains readable during all animation states.
+
+---
+
+# 17. LAYOUT AND GRID
+
+Use a disciplined twelve-column desktop grid.
+
+Create cinematic compositions with:
+
+- Full-bleed media.
+- Asymmetric editorial content.
+- Large food imagery.
+- Controlled negative space.
+- Layered typography.
+- Thin structural dividers.
+- Contrasting section surfaces.
+
+Desktop gutters: approximately 64–96px.
+
+Tablet gutters: approximately 32–48px.
+
+Mobile gutters: approximately 20–24px.
+
+Do not place every section inside a card.
+
+Avoid repetitive centered-heading and three-card layouts.
+
+Use different compositions according to each section's purpose.
+
+Maintain consistent alignment axes.
+
+---
+
+# 18. NAVIGATION
+
+Create a premium restaurant navigation system.
+
+Desktop:
+
+Official logo on the left or centrally positioned according to the final art direction.
+
+Visible links:
+
+- Home.
+- The Food.
+- Menu.
+- Experience.
+- Visit.
+
+Primary CTA:
+
+Reserve a Table.
+
+Use the verified reservation destination.
+
+Keep the navigation compact and elegant.
+
+Suggested appearance:
+
+- Transparent over the cinematic hero when contrast allows.
+- Solid deep emerald background while scrolling.
+- Thin bottom border.
+- Subtle active-state animation.
+- Restrained reservation button.
+
+Tablet:
+
+Visible primary navigation is mandatory.
+
+Use compact spacing or an accessible overflow mechanism.
+
+Mobile:
+
+Accessible hamburger navigation.
+
+Implement focus trapping, body scroll locking, focus restoration, route-change cleanup and safe-area handling.
+
+Ensure the navbar remains above the WebGL canvas.
+
+The 3D scene must never intercept navigation interactions.
+
+---
+
+# 19. WEBSITE ROUTES
+
+Proposed:
+
+/
+
+Homepage.
+
+/menu
+
+Actual menu or verified food categories.
+
+/experience
+
+Restaurant atmosphere and dining.
+
+/gallery
+
+Food, drinks and interior photography.
+
+/visit
+
+Address, directions, reservations and contact information.
+
+Create additional routes only if meaningful verified content exists.
+
+Do not build shallow filler pages.
+
+The homepage must also provide direct access to essential information.
+
+---
+
+# 20. HOMEPAGE NARRATIVE
+
+Create the homepage as a sequence of distinct cinematic chapters.
+
+01 — Vegetarian, Reimagined.
+
+02 — The Evolution of Flavour.
+
+03 — Elevated Vegetarian Options.
+
+04 — Discover the Food.
+
+05 — Culinary Craft.
+
+06 — The Art of Sharing.
+
+07 — A Different Kind of Dining.
+
+08 — Drinks and Sweet Endings.
+
+09 — Life at EVO.
+
+10 — Your Table Awaits.
+
+11 — Footer.
+
+Do not make every chapter an elaborate animation.
+
+Choose three or four signature experiences.
+
+Keep remaining sections readable, elegant and fast.
+
+---
+
+# 21. HERO — VEGETARIAN, REIMAGINED
+
+Create an exceptional opening composition.
+
+This must not be a generic fullscreen restaurant video.
+
+Suggested desktop composition:
+
+Deep emerald environment.
+
+Large editorial headline.
+
+One dominant isolated signature dish.
+
+Controlled foreground and background depth.
+
+Small brand positioning text.
+
+Visible reservation action.
+
+Secondary menu action.
+
+Subtle scroll indicator.
+
+Potential headline:
+
+Vegetarian.
+Reimagined.
+
+Alternative:
+
+Elevated by nature.
+Unexpected by design.
+
+Use one coherent headline.
+
+The dish should occupy enough visual space to create impact.
+
+Typography and food should interact compositionally without becoming unreadable.
+
+Use high-quality real photography, photogrammetry or a suitable approved 3D asset.
+
+Do not present an invented AI-generated dish as an actual EVO menu item.
+
+---
+
+# 22. HERO 3D SCENE
+
+If suitable assets are available, build the hero using React Three Fiber.
+
+Use:
+
+- Perspective camera with restrained distortion.
+- Physically based materials.
+- Controlled studio lighting.
+- Soft directional highlights.
+- Subtle rim lighting.
+- Contact shadows where appropriate.
+- Correct colour management.
+- Appropriate tone mapping.
+- Realistic food textures.
+
+The food should look appetizing rather than plastic.
+
+Avoid:
+
+- Excessive bloom.
+- Metallic vegetables.
+- Unnatural food colours.
+- Harsh glossy surfaces.
+- Cartoon-like models.
+- Uncontrolled camera rotation.
+- Large particle effects.
+
+Suggested pointer behaviour:
+
+Subtle positional response.
+
+Maximum rotational response approximately 3–6 degrees, adjusted visually.
+
+Damped movement.
+
+No continuous camera orbit.
+
+Disable pointer-based effects on touch devices.
+
+Prioritize stable composition.
+
+---
+
+# 23. 3D ASSET FEASIBILITY AUDIT
+
+Before implementing real-time 3D, inspect available assets.
+
+Determine whether the repository includes:
+
+- GLB models.
+- GLTF models.
+- OBJ files.
+- FBX files.
+- Blender files.
+- Transparent food photography.
+- Multi-angle images.
+- High-resolution food photography.
+- Suitable videos.
+- Ingredient assets.
+
+Choose the best implementation technique.
+
+Option A:
+
+Real GLB models with React Three Fiber.
+
+Option B:
+
+Photographic 2.5D composition with extracted image layers.
+
+Option C:
+
+Scroll-controlled image sequence.
+
+Option D:
+
+Scroll-scrubbed optimized video.
+
+Option E:
+
+Static authentic photography with subtle motion.
+
+Do not claim real 3D when the implementation is a flat animation.
+
+Do not generate poor-quality substitute food meshes just to satisfy a 3D requirement.
+
+Document the selected technique and its trade-offs.
+
+---
+
+# 24. 3D MODEL CREATION PIPELINE
+
+If required models are missing, determine whether suitable tooling is available.
+
+Potential tools:
+
+https://www.tripo3d.ai/
+
+https://www.meshy.ai/
+
+https://spline.design/
+
+https://www.blender.org/
+
+Use only authorized access.
+
+Do not automatically purchase assets or generate paid API requests.
+
+Proposed workflow:
+
+1. Select an authentic EVO dish photograph.
+2. Determine whether the dish can be reconstructed accurately.
+3. Obtain consistent multi-angle reference imagery.
+4. Generate or reconstruct the approved model.
+5. Inspect visual accuracy in Blender or another available viewer.
+6. Correct geometry.
+7. Correct orientation and scale.
+8. Optimize textures.
+9. Export as GLB.
+10. Test lighting and material appearance inside the actual website.
+
+Generated imagery may be used for conceptual visual elements only when appropriate.
+
+Do not falsely represent generated food as actual restaurant photography.
+
+If accurate 3D reconstruction is not possible, use actual photographs and video instead.
+
+---
+
+# 25. SIGNATURE EXPERIENCE — THE EVOLUTION OF FLAVOUR
+
+Create one cinematic scroll-driven food sequence.
+
+Suggested desktop scroll duration:
+
+Approximately 250–350vh.
+
+Refine based on actual storytelling and usability.
+
+Pin the visual stage only for the necessary sequence.
+
+Use GSAP ScrollTrigger to map progress continuously.
+
+Keep the timeline reversible when scrolling upward.
+
+Do not hijack scrolling.
+
+Stage 1 — 0% to 20%:
+
+Introduce the finished signature dish.
+
+Subtle camera push.
+
+Editorial headline.
+
+Stage 2 — 20% to 40%:
+
+Separate available verified visual ingredient elements.
+
+Increase depth gradually.
+
+Transition the headline.
+
+Stage 3 — 40% to 60%:
+
+Reveal the dimensional composition.
+
+Introduce carefully placed ingredient labels only where verified.
+
+Use restrained rotation.
+
+Stage 4 — 60% to 80%:
+
+Reassemble the dish.
+
+Bring the visual composition towards its final position.
+
+Transition colour and lighting.
+
+Stage 5 — 80% to 100%:
+
+Transition into authentic restaurant or food footage.
+
+Reveal the next section naturally.
+
+End all pinning cleanly.
+
+Keep reservation and navigation actions accessible.
+
+Do not create an unnecessarily long cinematic tunnel that blocks access to practical information.
+
+---
+
+# 26. SCROLL SEQUENCE TECHNICAL IMPLEMENTATION
+
+Choose the appropriate implementation.
+
+For real-time 3D:
+
+- Maintain one shared canvas where practical.
+- Drive object transformations from a mutable scroll-progress reference.
+- Avoid React state updates every animation frame.
+- Use stable reusable geometry.
+- Reuse textures and materials.
+- Use interpolated transforms.
+- Keep camera transitions smooth.
+- Synchronize GSAP and render updates.
+
+For canvas image sequences:
+
+- Use bounded preloading.
+- Load critical beginning frames first.
+- Decode images progressively.
+- Avoid preloading hundreds of full-resolution frames simultaneously.
+- Manage memory explicitly.
+- Draw only required frames.
+- Resize correctly for device pixel ratio.
+- Provide appropriate static fallbacks.
+
+For video scrubbing:
+
+- Use an optimized video with appropriate seek behaviour.
+- Test on Safari and mobile devices.
+- Avoid repeated expensive seeking.
+- Keep poster imagery available.
+- Use a fallback if smooth seeking is unreliable.
+
+Do not combine all three expensive techniques for the same visual effect.
+
+---
+
+# 27. MOBILE SIGNATURE EXPERIENCE
+
+Mobile must receive an independently designed experience.
+
+Do not simply scale down the desktop 3D scene.
+
+Recommended mobile approach:
+
+- Large static hero image or lightweight optimized clip.
+- Short editorial chapter transitions.
+- Natural stack-based food storytelling.
+- Selective image reveals.
+- No excessive pinned sections.
+- Reduced WebGL quality where real-time 3D is beneficial.
+
+Use the static composition for low-capability devices.
+
+Avoid scroll-scrubbed media if it causes stuttering or memory pressure.
+
+Visitors must be able to reach the menu, address and reservations immediately.
+
+---
+
+# 28. FOOD DISCOVERY SECTION
+
+Create a distinctive culinary discovery experience.
+
+Potential categories based on the source:
+
+- Asian-inspired dishes.
+- Contemporary vegetarian dishes.
+- Pizza.
+- Desserts.
+- Beverages.
+
+Validate actual menu classifications.
+
+Use the real media showing:
+
+- Korean-style veg ramen.
+- Quinoa masala pani puri.
+- Tandoori broccolini.
+- Exotic vegetable curry.
+- Lotus Biscoff milk cake.
+- Pizza.
+- Colourful beverages.
+
+Do not invent prices or ingredients.
+
+Potential composition:
+
+A large active dish image.
+
+Editorial dish name.
+
+Small category navigation.
+
+Supporting descriptions only when verified.
+
+Adjacent preview imagery.
+
+A clear menu link.
+
+Avoid generic rounded menu cards.
+
+---
+
+# 29. INTERACTIVE DISH EXPLORER
+
+Develop a meaningful interactive dish explorer.
+
+Desktop:
+
+Use an editorial split layout.
+
+Left:
+
+Dish names and verified categories.
+
+Right:
+
+Large photographic or dimensional food composition.
+
+Selecting a dish updates:
+
+- Active dish title.
+- Image or available video.
+- Verified description.
+- Supporting visual.
+- Background accent where appropriate.
+
+Use GSAP or CSS transitions for smooth changes.
+
+Potential motion:
+
+Image masks.
+
+Crossfades.
+
+Small perspective shifts.
+
+Subtle depth.
+
+Ensure keyboard and touch support.
+
+Do not require hovering to access information.
+
+Do not automatically switch dishes while the visitor is reading.
+
+Mobile:
+
+Use a natural gallery or accessible tab navigation.
+
+---
+
+# 30. DIMENSIONAL FOOD GALLERY
+
+Research React Bits Circular Gallery and custom curved gallery approaches.
+
+Create a visually distinctive gallery if performance allows.
+
+Potential appearance:
+
+A restrained arc of large food photographs.
+
+Selected image positioned prominently.
+
+Supporting dish name.
+
+Smooth user-controlled navigation.
+
+Do not make the gallery rotate continuously.
+
+Do not distort food imagery excessively.
+
+Ensure:
+
+- Keyboard controls.
+- Accessible names.
+- Previous and next controls.
+- Touch support.
+- Static alternatives.
+- No mandatory WebGL dependency for accessing content.
+
+If a WebGL gallery is too expensive alongside the main hero, implement the gallery using lightweight CSS transforms instead.
+
+---
+
+# 31. CULINARY CRAFT SECTION
+
+Use actual food preparation footage.
+
+Potential media:
+
+- Cheese pulls.
+- Sauce pours.
+- Plating.
+- Noodle preparation.
+- Beverage pouring.
+- Chef preparation.
+- Dessert finishing.
+
+Create an editorial cinematic sequence.
+
+Use one dominant video.
+
+Combine it with large typography and smaller supporting images.
+
+Potential headline:
+
+Crafted to surprise.
+
+Use short optimized video clips.
+
+Pause videos off-screen.
+
+Do not autoplay audio.
+
+Do not fabricate preparation methods.
+
+Consider scroll-driven video only when the footage is technically suitable.
+
+---
+
+# 32. PIZZA EXPERIENCE
+
+Create a visually bold pizza section.
+
+Use actual pizza photography and videos from the supplied assets.
+
+Potential design:
+
+Deep chilli-red background.
+
+Oversized ivory editorial typography.
+
+Large pizza composition.
+
+Authentic cheese-pull footage.
+
+Restrained dimensional motion.
+
+Potential headline:
+
+Made for sharing.
+
+Do not invent pizza names, recipes or ingredient claims.
+
+Avoid cartoon pizza graphics.
+
+Do not repeat the main 3D hero technique unnecessarily.
+
+Use this section as a colour and composition contrast.
+
+---
+
+# 33. DRINKS EXPERIENCE
+
+Create an expressive drinks section using actual EVO beverage photography.
+
+Potential visual treatment:
+
+Dark emerald or midnight forest backdrop.
+
+Tall photographic compositions.
+
+Controlled coloured reflections derived from the actual drinks.
+
+Editorial beverage names where verified.
+
+Subtle layered image motion.
+
+Use available beverage media.
+
+Do not assume drinks contain alcohol.
+
+Do not fabricate cocktail recipes or menu descriptions.
+
+Potential interaction:
+
+Category-based beverage selection.
+
+Use straightforward controls.
+
+Keep transitions quick and elegant.
+
+---
+
+# 34. DESSERT EXPERIENCE
+
+Create a contrasting ivory or champagne-toned section.
+
+Use real dessert imagery, including Lotus Biscoff milk cake and other verified offerings.
+
+Potential composition:
+
+Large dessert photograph.
+
+Oversized serif headline.
+
+Small supporting editorial caption.
+
+Close-up texture imagery.
+
+Potential headline:
+
+A beautiful ending.
+
+Use subtle image layering.
+
+Do not generate fake branded dessert products.
+
+Do not invent prices.
+
+---
+
+# 35. HUMAN-CENTRED DINING EXPERIENCE
+
+The supplied Instagram profile emphasizes people as well as food.
+
+Use appropriate authorized footage showing:
+
+- Friends dining.
+- Shared meals.
+- Restaurant atmosphere.
+- Social gatherings.
+- Staff preparation.
+- Contemporary interiors.
+
+Potential headline:
+
+Good food. Better company.
+
+Build a cinematic transition from food-centric scenes into human dining moments.
+
+Use authentic restaurant footage.
+
+Do not fabricate testimonials or customer quotations.
+
+Do not identify people in photographs unless the business provides authorized names and consent.
+
+---
+
+# 36. RESTAURANT INTERIOR EXPERIENCE
+
+Show EVO's actual physical environment.
+
+Use:
+
+- Teal seating.
+- Wood details.
+- Restaurant lighting.
+- Table arrangements.
+- Greenery.
+- Exterior signage.
+- Interior video footage.
+
+Potential layout:
+
+One wide cinematic image.
+
+Two vertically arranged supporting images.
+
+Large editorial heading.
+
+A visit or reservation action.
+
+Consider a subtle container-scroll perspective effect.
+
+Do not build an invented 3D restaurant interior.
+
+Do not provide a virtual tour unless suitable actual panoramic assets exist.
+
+---
+
+# 37. MENU PAGE
+
+Create a genuine functional restaurant menu experience.
+
+This page should prioritize readability and usability over dramatic animation.
+
+Design:
+
+- Ivory or dark emerald surfaces.
+- Strong category typography.
+- Clear item names.
+- Verified descriptions.
+- Verified prices.
+- Verified dietary indicators.
+- Accessible category navigation.
+
+Use actual menu information.
+
+If the complete menu is unavailable:
+
+Present verified food categories.
+
+Link to an official menu destination if available.
+
+Document the need for owner-provided menu data.
+
+Do not invent prices or complete menu offerings.
+
+Do not label items vegan, gluten-free or allergen-free without confirmation.
+
+---
+
+# 38. MENU INTERACTIONS
+
+Implement:
+
+- Accessible category tabs or anchor navigation.
+- Active-category indication.
+- Optional search if the actual menu is sufficiently large.
+- Readable descriptions.
+- Clearly defined price alignment.
+- Responsive layouts.
+
+Use subtle animated category transitions.
+
+Do not use 3D effects on every menu item.
+
+Do not hide essential information behind hover.
+
+The menu should load quickly even when the homepage's 3D assets are not loaded.
+
+---
+
+# 39. GALLERY PAGE
+
+Create an editorial gallery with authentic photos and videos.
+
+Possible categories:
+
+- Food.
+- Drinks.
+- Desserts.
+- The Space.
+- People.
+
+Use actual available media.
+
+Design an intentionally composed gallery.
+
+Avoid random masonry arrangements.
+
+Implement an accessible lightbox.
+
+Support:
+
+- Keyboard navigation.
+- Previous and next controls.
+- Escape-to-close.
+- Focus trapping.
+- Touch interaction.
+- Lazy loading.
+- Clear video controls.
+
+Preserve original media aspect ratios.
+
+Avoid repetitive use of identical photos.
+
+---
+
+# 40. RESERVATION EXPERIENCE
+
+Use the reservation information listed in the supplied PDF.
+
+Reservation link:
+
+https://link.district.in/DSTRKT/haehohwx
+
+Phone:
+
++91 87920 63399
+
+Verify both before launch.
+
+Implement real external reservation links.
+
+Use the appropriate tel link.
+
+Do not build a fake table reservation system.
+
+Do not fabricate availability, seating options or confirmation messages.
+
+Do not submit actual reservations during automated testing.
+
+Ensure the reservation CTA is visible:
+
+- In desktop navigation.
+- In mobile navigation.
+- In relevant homepage sections.
+- On the visit page.
+- In the footer.
+
+---
+
+# 41. VISIT PAGE
+
+Display verified:
+
+- Business name.
+- Address.
+- Reservation information.
+- Opening hours, if confirmed.
+- Directions.
+- Instagram.
+- Actual contact channels.
+
+Use the exact confirmed map destination.
+
+Do not invent parking facilities, accessibility features or operating hours.
+
+Avoid loading heavy maps on the homepage.
+
+Provide a practical directions link.
+
+Consider click-to-load maps on the visit page.
+
+Keep essential information available as HTML text.
+
+---
+
+# 42. FINAL CTA
+
+Create a dramatic but simple ending.
+
+Potential headline:
+
+Your table awaits.
+
+Use an actual illuminated restaurant photograph or authentic evening footage.
+
+Place the reservation action prominently.
+
+Use a contrasting ivory or deep emerald composition.
+
+Keep the message concise.
+
+Do not use artificial urgency.
+
+The website's story should resolve into a practical invitation to visit.
+
+---
+
+# 43. FOOTER
+
+Design an original brand-led footer.
+
+Potential layout:
+
+Oversized official EVO wordmark.
+
+Brand positioning.
+
+Verified contact details.
+
+Address.
+
+Quick navigation.
+
+District reservation link.
+
+Instagram link.
+
+Legal information where appropriate.
+
+Use strong typography and thin editorial rules.
+
+Avoid generic four-column corporate layouts.
+
+Do not invent a newsletter or additional social channels.
+
+---
+
+# 44. MEDIA INVENTORY
+
+Inspect every supplied media asset.
+
+Create MEDIA_INVENTORY.md.
+
+For each asset record:
+
+- Original filename.
+- Source.
+- Visual subject.
+- Dimensions.
+- Aspect ratio.
+- Format.
+- File size.
+- Quality.
+- Proposed usage.
+- Optimization requirements.
+- Permission considerations.
+
+Categorize:
+
+- Brand assets.
+- Food.
+- Pizza.
+- Ramen.
+- Desserts.
+- Drinks.
+- Preparation.
+- Restaurant interiors.
+- Restaurant exteriors.
+- Lifestyle.
+- People.
+- Campaign graphics.
+- Reels.
+
+Use as many suitable authentic assets as meaningfully possible.
+
+Distribute them across different pages.
+
+Do not force every image into the homepage.
+
+Do not replace authentic EVO media with generic AI-generated restaurant visuals.
+
+---
+
+# 45. IMAGE PROCESSING
+
+Implement:
+
+- AVIF or WebP where appropriate.
+- Responsive image variants.
+- srcset.
+- sizes.
+- Explicit dimensions.
+- Correct aspect ratios.
+- Lazy loading.
+- Appropriate fetch priorities.
+- Mobile art-directed crops.
+- Meaningful alt text.
+
+Preserve food texture and natural appearance.
+
+Do not overcompress food photography.
+
+Do not heavily alter restaurant colours.
+
+Keep original media safe.
+
+Store optimized assets separately.
+
+---
+
+# 46. VIDEO PROCESSING
+
+Use FFmpeg where available.
+
+Inspect original reels.
+
+Extract meaningful clips.
+
+Potential durations:
+
+2–4 seconds for detail loops.
+
+5–10 seconds for cinematic sections.
+
+Longer only when meaningful.
+
+Optimize:
+
+- Resolution.
+- Bitrate.
+- Codec.
+- Poster images.
+- Fast-start playback.
+- Loop consistency.
+- Media preload strategy.
+
+Remove audio from decorative autoplay clips where appropriate.
+
+Do not use multiple simultaneous autoplay videos.
+
+Pause off-screen videos.
+
+Do not load the complete media library during initial page load.
+
+---
+
+# 47. THREE.JS AND REACT THREE FIBER
+
+Official documentation:
+
+https://threejs.org/docs/
+
+https://r3f.docs.pmnd.rs/
+
+https://drei.docs.pmnd.rs/
+
+Use:
+
+three
+
+@react-three/fiber
+
+@react-three/drei
+
+If actual implementation requirements justify them.
+
+Use compatible versions of React and Three.js packages.
+
+Implement:
+
+- Lazy-loaded 3D scene.
+- Error boundary.
+- Suspense loading.
+- Static poster fallback.
+- Stable camera.
+- Efficient lighting.
+- Reusable geometry.
+- Appropriate material configuration.
+- Correct disposal.
+- WebGL context-loss handling.
+- Capability-based quality settings.
+
+Avoid excessive post-processing dependencies.
+
+Do not use WebGL as a requirement for basic website navigation.
+
+---
+
+# 48. 3D PERFORMANCE BUDGET
+
+Treat these as initial engineering budgets, not universal limits.
+
+Target:
+
+- Hero GLB approximately 1–3 MB compressed where practical.
+- Texture sizes primarily 1K.
+- Selective 2K textures only when visually necessary.
+- Controlled polygon count.
+- Limited texture count.
+- Desktop DPR capped around 1.5.
+- Mobile DPR around 1 where necessary.
+- Minimal shadow complexity.
+- No unnecessary real-time reflections.
+
+Investigate:
+
+- Meshopt compression.
+- Draco compression where suitable.
+- KTX2/Basis textures.
+- Geometry simplification.
+- Texture atlases where beneficial.
+- Draw-call reduction.
+
+Measure actual GPU and rendering performance.
+
+Do not degrade food appearance beyond acceptable visual quality.
+
+Use a static or pre-rendered alternative when real-time rendering is unsuitable.
+
+---
+
+# 49. RENDERING AND RESOURCE MANAGEMENT
+
+Optimize WebGL lifecycle.
+
+Do not recreate models on every render.
+
+Do not recreate materials unnecessarily.
+
+Avoid per-frame React state updates.
+
+Use refs for animation progress and object transforms.
+
+Stop animation loops when scenes are not visible where practical.
+
+Use demand rendering for scenes that do not need continuous animation.
+
+Ensure scroll and pointer events correctly invalidate demand-rendered scenes.
+
+Dispose of resources only when no longer shared or used.
+
+Do not inadvertently dispose shared cached materials and textures.
+
+Clean up:
+
+- Timelines.
+- Event listeners.
+- Observers.
+- Render subscriptions.
+- Video resources.
+- GPU resources owned by the component.
+
+Test repeated route navigation.
+
+Check for increasing memory consumption.
+
+---
+
+# 50. GSAP MOTION SYSTEM
+
+Use GSAP and ScrollTrigger.
+
+Official documentation:
+
+https://gsap.com/docs/v3/
+
+https://gsap.com/docs/v3/Plugins/ScrollTrigger/
+
+Use @gsap/react where appropriate.
+
+Create a centralized motion system.
+
+Support:
+
+- Scene timelines.
+- Scroll progress.
+- Text transitions.
+- Image masks.
+- Camera transformations.
+- Section colour transitions.
+- Menu interaction.
+- Responsive motion variants.
+
+Use proper React lifecycle cleanup.
+
+Refresh ScrollTrigger when actual layout dimensions change.
+
+Avoid creating duplicate timelines.
+
+Do not hide content permanently if animation initialization fails.
+
+Keep semantic content independent from animation layers.
+
+---
+
+# 51. LENIS SMOOTH SCROLLING
+
+Use Lenis.
+
+https://lenis.darkroom.engineering/
+
+Integrate with GSAP correctly.
+
+Use one coordinated requestAnimationFrame mechanism.
+
+Do not create multiple redundant loops.
+
+Support:
+
+- Native scrolling fallback.
+- Keyboard navigation.
+- Anchor links.
+- Focus movement.
+- Browser history.
+- Scroll restoration.
+- Touch interactions.
+- Nested menu scrolling.
+
+Disable or simplify smooth scrolling when reduced-motion preferences require it.
+
+Avoid scroll-jacking.
+
+Test Lenis with pinned WebGL scenes.
+
+Ensure mobile scrolling remains responsive.
+
+---
+
+# 52. SELECTIVE AI-GENERATED VISUAL ELEMENTS
+
+AI-generated visuals may be useful for:
+
+- Abstract non-food background elements.
+- Conceptual 3D transitions.
+- Original decorative textures.
+- Campaign-style artistic compositions.
+- Reference views for proposed 3D assets.
+
+Do not use AI-generated assets to misrepresent:
+
+- Actual restaurant dishes.
+- Actual food ingredients.
+- Actual interior appearance.
+- Actual customers.
+- Actual staff.
+- Actual restaurant services.
+
+Maintain provenance documentation.
+
+Clearly distinguish authentic business photography from conceptual image generation.
+
+Do not use copyrighted reference assets without appropriate permission.
+
+---
+
+# 53. SHADERS AND ADVANCED EFFECTS
+
+Research Codrops and appropriate WebGL documentation.
+
+Potential effects:
+
+- Subtle image displacement.
+- Organic masked transitions.
+- Depth-based scene blending.
+- Controlled image distortion.
+- Cinematic colour transitions.
+
+Use no more than one or two advanced shader effects.
+
+Avoid shaders that distort food into an unappetizing appearance.
+
+Do not place a continuously rendering shader behind every section.
+
+Provide a CSS or static alternative.
+
+Custom shaders must be documented and maintainable.
+
+---
+
+# 54. MOTION HIERARCHY
+
+Define three motion levels.
+
+Level 1 — Signature experiences:
+
+- 3D hero.
+- Evolution of Flavour.
+- Selected immersive culinary transition.
+
+Level 2 — Editorial storytelling:
+
+- Image reveals.
+- Gallery transitions.
+- Typography movement.
+- Section colour transitions.
+
+Level 3 — Functional microinteractions:
+
+- Buttons.
+- Navigation.
+- Menu categories.
+- Lightbox controls.
+- Reservation links.
+
+Suggested durations:
+
+Functional controls: 150–250ms.
+
+Editorial reveals: 450–800ms.
+
+Cinematic transitions: determined by scroll progress.
+
+Avoid making every element animate.
+
+The experience should feel designed rather than decorated.
+
+---
+
+# 55. TECHNOLOGY STACK
+
+Use the existing repository when provided.
+
+Preferred stack:
+
+- React.
+- Vite.
+- TypeScript.
+- React Router where justified.
+- GSAP.
+- ScrollTrigger.
+- Lenis.
+- React Three Fiber.
+- Three.js.
+- Drei.
+- Lucide.
+- CSS custom properties.
+- shadcn/ui selectively.
+- React Bits components selectively.
+
+Do not install multiple animation libraries without a clear reason.
+
+Do not introduce an unnecessary backend.
+
+Do not migrate frameworks just for visual effects.
+
+Choose dependencies based on actual requirements.
+
+---
+
+# 56. APPLICATION ARCHITECTURE
+
+Potential structure:
+
+src/app
+
+src/components
+
+src/features/home
+
+src/features/menu
+
+src/features/gallery
+
+src/features/experience
+
+src/features/visit
+
+src/features/three
+
+src/features/motion
+
+src/data
+
+src/styles
+
+src/hooks
+
+src/lib
+
+src/types
+
+Potential components:
+
+Header
+
+DesktopNavigation
+
+MobileNavigation
+
+HeroExperience
+
+HeroScene
+
+SignatureDishModel
+
+ScrollSceneController
+
+EvolutionOfFlavour
+
+SceneFallback
+
+DishExplorer
+
+CulinaryGallery
+
+CraftFilm
+
+PizzaFeature
+
+BeverageFeature
+
+DessertFeature
+
+DiningExperience
+
+MenuNavigation
+
+ReservationCTA
+
+VisitDetails
+
+Footer
+
+Keep business data separate from presentation.
+
+Use typed content models.
+
+Avoid unnecessary global state.
+
+Maintain predictable resource ownership.
+
+---
+
+# 57. LOADING EXPERIENCE
+
+Do not introduce a blocking full-screen loader.
+
+The website must immediately display:
+
+- Logo.
+- Navigation.
+- Headline.
+- Menu action.
+- Reservation action.
+- Hero poster.
+
+Load the 3D experience progressively.
+
+Replace the poster only after the scene is ready.
+
+Avoid visible black frames.
+
+Avoid layout shifts.
+
+Provide graceful failure handling.
+
+If a model fails to load, retain the attractive static composition.
+
+Do not block the full website because a decorative model fails.
+
+---
+
+# 58. RESPONSIVE REQUIREMENTS
+
+Test:
+
+320px.
+
+360px.
+
+375px.
+
+390px.
+
+414px.
+
+430px.
+
+600px.
+
+768px.
+
+820px.
+
+1024px.
+
+1280px.
+
+1440px.
+
+1920px.
+
+2560px.
+
+Desktop and tablet:
+
+Visible primary navigation.
+
+Mobile:
+
+Hamburger navigation.
+
+Independently adapt:
+
+- Hero typography.
+- Food composition.
+- Canvas dimensions.
+- Scroll timelines.
+- Menu layout.
+- Gallery.
+- Restaurant media.
+- Reservation actions.
+- Footer.
+
+Prevent:
+
+- Horizontal overflow.
+- Clipped text.
+- Broken image crops.
+- Overlapping content.
+- Canvas intercepting interactions.
+- Excessive pinning.
+- Awkward mobile whitespace.
+
+---
+
+# 59. ACCESSIBILITY
+
+Follow WCAG 2.2 AA principles.
+
+Implement:
+
+- Semantic HTML.
+- Logical heading structure.
+- Keyboard navigation.
+- Visible focus states.
+- Accessible dialogs.
+- Accessible menus.
+- Meaningful image descriptions.
+- Sufficient contrast.
+- Reduced-motion support.
+- Skip-to-content navigation.
+- Accessible video controls.
+
+Provide meaningful static alternatives for all decorative 3D scenes.
+
+Do not place important business content exclusively inside a canvas.
+
+Do not rely on motion to communicate required information.
+
+Allow decorative animations lasting longer than applicable accessibility limits to be paused where required.
+
+Ensure reservation functionality works without WebGL.
+
+---
+
+# 60. PERFORMANCE TARGETS
+
+Target:
+
+Lighthouse Performance: 90+.
+
+Accessibility: 95+.
+
+Best Practices: 95+.
+
+SEO: 95+.
+
+LCP: 2.5 seconds or less.
+
+CLS: 0.1 or less.
+
+Field INP: 200ms or less.
+
+Target smooth animation approaching 60 FPS on suitable desktop hardware.
+
+Maintain usable performance on representative mid-range mobile devices.
+
+These are targets, not guaranteed results.
+
+Measure actual production builds.
+
+Record:
+
+- Initial bundle size.
+- Deferred 3D bundle size.
+- Model payload.
+- Texture payload.
+- Media payload.
+- Main-thread performance.
+- Animation frame stability.
+- Memory usage.
+- Actual Lighthouse results.
+
+Do not fabricate metrics.
+
+Do not report real-user field data without actual measurements.
+
+---
+
+# 61. QUALITY ADAPTATION
+
+Implement sensible capability-based enhancement.
+
+High-quality experience:
+
+- Real-time 3D.
+- Appropriate lighting.
+- Controlled desktop motion.
+
+Medium-quality experience:
+
+- Reduced pixel ratio.
+- Simplified effects.
+- Lower texture resolution.
+- Reduced shadow cost.
+
+Low-quality experience:
+
+- Static photography or optimized pre-rendered media.
+- Native scrolling.
+- No expensive shaders.
+
+Reduced-motion experience:
+
+- Static compositions.
+- Immediate content.
+- Functional navigation.
+- No scroll-dependent camera movement.
+
+Do not rely solely on screen width to determine device capability.
+
+Test actual runtime behaviour.
+
+Avoid constantly switching quality settings in a distracting way.
+
+---
+
+# 62. LOCAL SEO
+
+Prepare appropriate SEO foundations.
+
+Potential verified search themes:
+
+- Vegetarian restaurant in Jayanagar.
+- Vegetarian dining in Bengaluru.
+- Modern vegetarian restaurant in Bangalore.
+- EVO Bengaluru.
+- Vegetarian dining near City College.
+
+Use:
+
+- Unique page titles.
+- Meta descriptions.
+- Semantic headings.
+- Appropriate canonical URLs.
+- Open Graph metadata.
+- Sitemap.
+- Robots configuration.
+- Meaningful internal links.
+- Descriptive alt text.
+- Restaurant structured data.
+
+Use only verified business information.
+
+Do not invent ratings, reviews, opening hours or price ranges.
+
+Keep the independent prototype private or restricted from indexing until authorized.
+
+---
+
+# 63. SECURITY AND PRIVACY
+
+Do not expose API credentials.
+
+Do not introduce unnecessary personal information collection.
+
+Use safe external links.
+
+Validate external reservation destinations.
+
+Do not publish confidential material.
+
+Do not add unauthorized analytics or tracking.
+
+Do not fabricate forms or confirmations.
+
+Do not perform real reservations during testing.
+
+Respect asset licensing and client permissions.
+
+---
+
+# 64. ANTI-AI-SLOP RULES
+
+Strictly avoid:
+
+- Generic restaurant templates.
+- Random floating objects unrelated to EVO.
+- Repetitive rounded cards.
+- Excessive pill badges.
+- Purple technology gradients.
+- Neon glows.
+- Generic 3D spheres.
+- Glossy plastic-looking food.
+- Fake restaurant imagery.
+- Excessive glassmorphism.
+- Oversized headings that obscure content.
+- Random WebGL effects.
+- Unnecessary custom cursors.
+- Repetitive entrance animations.
+- Excessive scroll pinning.
+- Fake reviews.
+- Fabricated statistics.
+- Generic stock photography.
+
+Prioritize:
+
+- Original art direction.
+- Authentic food imagery.
+- Exceptional typography.
+- Meaningful dimensional storytelling.
+- Accurate visual representation.
+- Precise spacing.
+- Optical alignment.
+- Cinematic composition.
+- Controlled motion.
+- Functional hospitality information.
+- Maintainable engineering.
+
+The website must feel professionally art-directed, not generated from a component library.
+
+---
+
+# 65. BROWSER-BASED DESIGN REVIEW
+
+Run the actual application.
+
+Use Playwright or available browser automation.
+
+Capture:
+
+- Hero initial state.
+- Hero after model loading.
+- Signature timeline at 0% progress.
+- 25% progress.
+- 50% progress.
+- 75% progress.
+- 100% progress.
+- Reverse-scroll states.
+- Gallery.
+- Menu.
+- Visit page.
+- Desktop navigation.
+- Mobile navigation.
+- Footer.
+
+Test at:
+
+1440px desktop.
+
+820px tablet.
+
+390px mobile.
+
+Inspect the actual visual output.
+
+Correct:
+
+Poor food materials.
+
+Dark or muddy rendering.
+
+Awkward overlap.
+
+Bad typography.
+
+Visual discontinuities.
+
+Animation jumps.
+
+Poor image cropping.
+
+Excessive motion.
+
+Broken responsive layouts.
+
+---
+
+# 66. TECHNICAL TESTING
+
+Test:
+
+- Route navigation.
+- Reservation links.
+- Telephone links.
+- Directions links.
+- Mobile navigation.
+- Gallery controls.
+- Menu categories.
+- Keyboard navigation.
+- Reduced-motion mode.
+- WebGL unavailable.
+- WebGL context loss.
+- Model download failure.
+- Slow network.
+- Video playback failure.
+- Image loading.
+- Reverse scrolling.
+- Fast scrolling.
+- Repeated route navigation.
+- Browser resizing.
+- Device orientation changes.
+- Background tab behaviour.
+- Resource cleanup.
+
+Run:
+
+- TypeScript checks.
+- ESLint.
+- Production build.
+- Playwright.
+- Accessibility tests.
+- Lighthouse.
+
+Where available, test Chromium, Firefox and WebKit.
+
+Do not claim tests passed unless executed.
+
+---
+
+# 67. THREE DESIGN REFINEMENT PASSES
+
+Pass 1 — Creative direction.
+
+Evaluate:
+
+- Brand identity.
+- Food presentation.
+- Originality.
+- Colour.
+- Typography.
+- Narrative.
+- Restaurant atmosphere.
+
+Pass 2 — Dimensional and motion quality.
+
+Evaluate:
+
+- Lighting.
+- Materials.
+- Camera.
+- Composition.
+- Scroll timing.
+- Scene transitions.
+- Pointer behaviour.
+- Animation continuity.
+
+Pass 3 — Production quality.
+
+Evaluate:
+
+- Responsiveness.
+- Accessibility.
+- Loading.
+- Memory.
+- Frame performance.
+- SEO.
+- Functionality.
+- Browser compatibility.
+
+Do not accept the first implementation.
+
+Refine until the actual browser output meets the intended design quality.
+
+---
+
+# 68. IMPLEMENTATION PHASES
+
+Phase 1 — Business discovery.
+
+Inspect PDF and authentic media.
+
+Verify business details.
+
+Audit repository.
+
+Phase 2 — Deep reference research.
+
+Inspect MotionSites workflows.
+
+Inspect TÒPAS, BAAN and EMBER.
+
+Research specific components.
+
+Document original adaptations.
+
+Phase 3 — Static art direction.
+
+Create design system.
+
+Build navigation.
+
+Create hero poster composition.
+
+Establish homepage narrative.
+
+Design all primary pages.
+
+Phase 4 — 3D feasibility.
+
+Inventory available models.
+
+Choose actual 3D, 2.5D or pre-rendered media.
+
+Build an isolated prototype.
+
+Validate food visual quality.
+
+Phase 5 — Signature motion.
+
+Implement hero enhancements.
+
+Implement Evolution of Flavour.
+
+Integrate GSAP and Lenis.
+
+Create responsive alternatives.
+
+Phase 6 — Complete content implementation.
+
+Food explorer.
+
+Menu.
+
+Gallery.
+
+Restaurant experience.
+
+Visit.
+
+Reservation actions.
+
+Phase 7 — Optimization.
+
+Media compression.
+
+WebGL optimization.
+
+Bundle analysis.
+
+Accessibility.
+
+SEO.
+
+Phase 8 — Quality assurance.
+
+Browser inspection.
+
+Screenshots.
+
+Functional tests.
+
+Performance measurement.
+
+Final refinements.
+
+Do not allow an unresolved 3D asset problem to block the rest of the website.
+
+---
+
+# 69. REQUIRED DOCUMENTATION
+
+Create concise documents:
+
+BUSINESS_RESEARCH.md
+
+DESIGN_RESEARCH.md
+
+DESIGN_DIRECTION.md
+
+DESIGN_SYSTEM.md
+
+MEDIA_INVENTORY.md
+
+3D_ASSET_PIPELINE.md
+
+MOTION_SYSTEM.md
+
+PERFORMANCE_REPORT.md
+
+QA_REPORT.md
+
+Document:
+
+- Verified facts.
+- Creative decisions.
+- Reference sources.
+- Adaptation rationale.
+- Asset provenance.
+- Actual 3D implementation technique.
+- Missing assets.
+- Fallback behaviour.
+- Actual measurements.
+- Remaining issues.
+
+Do not create excessive documentation that duplicates source code.
+
+---
+
+# 70. CLIENT PROPOSAL STATUS
+
+This website is an independent Codevirel Studio creative proposal.
+
+Do not imply that EVO commissioned, approved or officially launched it unless confirmed.
+
+Keep preview access appropriately restricted.
+
+Do not impersonate the official restaurant.
+
+Obtain required media and brand permissions before public publication.
+
+Do not place Codevirel Studio branding inside the restaurant's main visual identity.
+
+If appropriate, label the preview as an independent website concept.
+
+---
+
+# 71. FUTURE SHOWCASE READINESS
+
+Prepare the implementation for a future cinematic social media showcase.
+
+Potential format:
+
+9:16.
+
+1080 × 1920.
+
+30–45 seconds.
+
+Suggested sequence:
+
+- Hero dish reveal.
+- Ingredient separation.
+- Dimensional food composition.
+- Dish assembly.
+- Food gallery.
+- Restaurant experience.
+- Mobile interface.
+- Reservation CTA.
+- Codevirel Studio concept attribution.
+
+Use actual browser recordings.
+
+Do not fake website interactions using unrelated footage.
+
+Do not compromise normal website usability for the showcase video.
+
+---
+
+# 72. FINAL DELIVERABLES
+
+Deliver:
+
+- Complete React + Vite website.
+- Original EVO art direction.
+- Responsive design system.
+- Premium navigation.
+- Cinematic food-led hero.
+- Dimensional food experience where feasible.
+- Evolution of Flavour scroll storytelling.
+- Authentic food gallery.
+- Culinary craft section.
+- Restaurant atmosphere section.
+- Functional menu experience.
+- Authentic reservation links.
+- Visit page.
+- Optimized media.
+- GSAP and Lenis integration.
+- WebGL fallback.
+- Reduced-motion support.
+- Accessible navigation.
+- SEO foundations.
+- Actual test results.
+- Actual performance measurements.
+- Desktop screenshots.
+- Tablet screenshots.
+- Mobile screenshots.
+- Reference research.
+- Asset documentation.
+- Remaining limitations.
+
+---
+
+# 73. FINAL ACCEPTANCE CRITERIA
+
+The implementation is complete only when:
+
+The website is visually unique to EVO.
+
+The original logo is preserved.
+
+The vegetarian positioning is clear.
+
+The website does not resemble previous hospitality projects.
+
+The food looks authentic and appetizing.
+
+The main dimensional experience is professionally composed.
+
+Motion has a clear purpose.
+
+The actual implementation matches the documented 3D technique.
+
+Scroll progress remains reversible.
+
+Navigation remains accessible.
+
+The website works without WebGL.
+
+Reduced-motion mode works.
+
+Desktop and tablet navigation remain visible.
+
+Mobile navigation is accessible.
+
+No significant horizontal overflow exists.
+
+The menu is practical.
+
+Reservations use genuine destinations.
+
+No business information has been fabricated.
+
+No generated food is falsely presented as authentic.
+
+The website remains usable on mobile.
+
+Performance is measured.
+
+Accessibility is tested.
+
+Resource cleanup is verified.
+
+The production build succeeds.
+
+Remaining limitations are documented.
+
+---
+
+# 74. FINAL EXECUTION COMMAND
+
+Begin with deep reference research.
+
+Inspect MotionSites.ai thoroughly.
+
+Inspect the specified 3D restaurant references.
+
+Study actual motion behaviour, lighting, camera movement, typography and scroll progression.
+
+Research specific React Bits, Aceternity, Codrops and 21st.dev components.
+
+Inspect all supplied EVO photographs and videos.
+
+Use relevant installed Claude Code skills and browser automation tools.
+
+Develop an original EVO visual identity.
+
+Create the complete static website foundation.
+
+Prototype the 3D experience independently.
+
+Select the most appropriate combination of real-time 3D, layered photography, optimized image sequences and cinematic media.
+
+Implement the signature Evolution of Flavour sequence.
+
+Use GSAP and Lenis with a controlled motion hierarchy.
+
+Complete every meaningful website page.
+
+Keep business information accurate.
+
+Prioritize authentic food photography.
+
+Optimize the experience for desktop, tablet and mobile.
+
+Run the website.
+
+Inspect actual rendered output.
+
+Perform three visual refinement passes.
+
+Test functionality, accessibility, motion cleanup and performance.
+
+Validate the production build.
+
+Do not stop after planning.
+
+Do not stop after creating a 3D hero.
+
+Do not stop when the code merely compiles.
+
+Finish the complete website.
+
+The final result should feel like an award-quality contemporary vegetarian restaurant experience where food, typography, dimensional design and motion work together as one original creative identity.
+
+EVO.
+
+Elevated. Vegetarian. Options.
+
+Beyond the plate.
